@@ -33,3 +33,8 @@ This is a polished, **static, responsive** portfolio for Oluwaseyi Adewuyi. It c
 - Two project pages (Niagara Transit and Retail Labs) remain factual descriptions pending verified screenshots.
 
 All screenshot galleries are clickable; press Escape to close a full-size preview. Site uses no analytics trackers or external JS dependencies.
+
+
+## Latest website edit
+
+Removed the public-facing “Credit & sharing” callouts from the MobileMarket case study pages. Group credit labels were replaced with neutral “Academic project” labels. This does not assert that the projects were completed individually. Original project files are not embedded as downloads.
