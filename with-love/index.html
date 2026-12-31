@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#361724">
+<meta name="robots" content="noindex,nofollow">
+<title>A little surprise for you</title>
+<meta name="description" content="A little New Year letter, from my heart to yours.">
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<main class="cover entrance" id="entrance" aria-labelledby="entrance-title">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cover-frame" aria-hidden="true"></div>
+  <div class="constellation" aria-hidden="true"><i>✦</i><i>✧</i><i>✦</i><i>✧</i><i>✦</i></div>
+  <div class="cover-inner">
+    <div class="seal" aria-hidden="true">♡</div>
+    <h1 id="entrance-title">A little surprise<em>just for you.</em></h1>
+    <p>Someone made something special for you. Enter your first name to open it.</p>
+    <form id="entrance-form" class="entrance-form" novalidate>
+      <label for="recipient-name">Your first name</label>
+      <input id="recipient-name" name="name" type="text" autocomplete="given-name" autocapitalize="words" placeholder="Type your name" maxlength="50" required aria-describedby="name-feedback">
+      <button class="open-letter" type="submit">Unlock your surprise <span aria-hidden="true">♡</span></button>
+      <p id="name-feedback" class="name-feedback" role="alert"></p>
+    </form>
+    <noscript><p>Please enable JavaScript to open your surprise.</p></noscript>
+  </div>
+</main>
+<template id="letter-template">
+<main id="surprise">
+<section class="cover" aria-labelledby="cover-title">
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cover-frame" aria-hidden="true"></div>
+  <div class="constellation" aria-hidden="true"><i>✦</i><i>✧</i><i>✦</i><i>✧</i><i>✦</i></div>
+  <div class="cover-inner">
+    <span class="eyebrow">NEW YEAR'S EVE · 2026</span>
+    <div class="seal" aria-hidden="true">♡</div>
+    <h1 id="cover-title" tabindex="-1">Abiola<span>,</span><em>my love.</em></h1>
+    <p>Before we step into another year, there’s something I want you to know.</p>
+    <button class="open-letter" id="open-letter" type="button">Open your letter <span aria-hidden="true">♡</span></button>
+    <div class="signature">With all my love, Seyi</div>
+  </div>
+</section>
+<section class="letter-section" id="letter" aria-labelledby="letter-heading">
+  <div class="letter-paper">
+    <div class="letter-date">December 31, 2026</div>
+    <p class="salutation" id="letter-heading">My dearest Abiola,</p>
+    <p>As this year comes to a close, I want to pause and appreciate one of the most beautiful parts of my life: <strong>you.</strong></p>
+    <p>Thank you for being you. Thank you for the warmth you bring into my life, for the little things that make the biggest difference, and for the happiness that comes with knowing I have you by my side.</p>
+    <p>I hope you know how much I admire the woman you are. Your heart, your strength, your kindness, and everything that makes you uniquely Abiola. You are precious to me in ways that words can only begin to explain.</p>
+    <p>Looking back at our pictures and videos makes me smile. Whether we’re dressed up, sitting in the car, or standing together at the airport, the memories are special because they are ours. I look forward to making so many more with you.</p>
+    <p>Life can get busy, and sometimes the most important things go unsaid. So let me say it plainly: I see you, I value you, and I am grateful for you. I never want you to forget how special you are to me.</p>
+    <p>As we welcome 2027, I pray this new year brings you endless reasons to smile, answered prayers, peace, growth, and all the beautiful things your heart desires. I look forward to more laughter, more memories, and more moments of choosing and loving each other.</p>
+    <p>Happy New Year, my love. May this be a beautiful chapter for you and for us.</p>
+    <div class="closing">Always, with love,<br><span>Seyi</span></div>
+  </div>
+</section>
+<section class="appreciation" aria-labelledby="app-title">
+  <span class="eyebrow">A LITTLE REMINDER</span>
+  <h2 id="app-title">You are <em>so loved.</em></h2>
+  <div class="appreciation-grid">
+    <article><span aria-hidden="true">✦</span><h3>You matter.</h3><p>Not just because of what you do, but simply because of who you are.</p></article>
+    <article><span aria-hidden="true">♡</span><h3>You are cherished.</h3><p>Your presence is a gift, and I am thankful that our paths crossed.</p></article>
+    <article><span aria-hidden="true">✧</span><h3>You are worth celebrating.</h3><p>Today, tomorrow, and in all the wonderful chapters ahead.</p></article>
+  </div>
+</section>
+<section class="memories" id="memories" aria-labelledby="mem-title">
+  <h2 id="mem-title">Moments I want <em>to keep.</em></h2>
+  <p class="section-intro">These are a few of the memories I’m taking with me into 2027.</p>
+  <div class="photo-grid">
+    <figure><img src="media/photo-1.jpg" alt="Abiola and Seyi sharing a moment in the car" loading="lazy"></figure>
+    <figure><img src="media/photo-2.jpg" alt="Abiola and Seyi together at the airport" loading="lazy"></figure>
+    <figure><img src="media/photo-3.jpg" alt="A playful photograph of Abiola and Seyi dressed up" loading="lazy"></figure>
+    <figure><img src="media/photo-4.jpg" alt="Another photograph of Abiola and Seyi together at the airport" loading="lazy"></figure>
+  </div>
+  <h3 class="video-heading">Memories in motion</h3>
+  <div class="video-grid">
+    <video controls playsinline preload="none" poster="media/memory-1.jpg" aria-label="Our first video memory"><source src="media/memory-1.mp4" type="video/mp4">Your browser does not support video.</video>
+    <video controls playsinline preload="none" poster="media/memory-2.jpg" aria-label="Our second video memory"><source src="media/memory-2.mp4" type="video/mp4">Your browser does not support video.</video>
+    <video controls playsinline preload="none" poster="media/memory-3.jpg" aria-label="Our third video memory"><source src="media/memory-3.mp4" type="video/mp4">Your browser does not support video.</video>
+  </div>
+</section>
+<section class="future" aria-labelledby="future-title">
+  <div class="year-mark"><span>2026</span><span class="year-heart">♡</span><span>2027</span></div>
+  <h2 id="future-title">Here’s to another<br><em>beautiful year of us.</em></h2>
+  <p>May love, laughter, and God’s blessings fill every season of your life.</p>
+  <button class="heart-button" type="button" id="heart-button">A little more love ♡</button>
+  <p class="love-note" id="love-note" aria-live="polite"></p>
+  <footer>Made with love, just for Abiola.</footer>
+</section>
+</main>
+</template>
+<div id="hearts" aria-hidden="true"></div>
+</body>
+</html>
